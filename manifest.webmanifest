@@ -1,0 +1,17 @@
+{
+  "name": "Rally — Badminton Scorekeeper",
+  "short_name": "Rally",
+  "description": "A phone-friendly badminton doubles scoreboard",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b1718",
+  "theme_color": "#0b1718",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
