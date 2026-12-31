@@ -22,3 +22,5 @@
 .team-card input{cursor:text}.team-card button{cursor:pointer}
 
 .team-head .team-name{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.players .player-name{display:inline-block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+.team-edit-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;gap:12px;align-items:end;padding:12px;border:1px solid var(--line,#274041);border-radius:12px}.team-edit-row .field-label{min-width:0}.team-editor{margin:18px 0}.team-editor small{display:block;margin-top:12px;color:var(--muted,#91a5a4)}.match-record .record-detail section+section{margin-top:18px}.match-record h4{margin:10px 0 6px}@media(max-width:700px){.team-edit-row{grid-template-columns:1fr 1fr}.team-edit-row .danger-btn{grid-column:1/-1}}
