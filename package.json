@@ -1,0 +1,14 @@
+{
+  "name": "rally-badminton-scorekeeper",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "dependencies": {
+    "@vercel/blob": "^3.0.1"
+  }
+}

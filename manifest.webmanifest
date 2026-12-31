@@ -1,7 +1,7 @@
 {
   "name": "Rally — Badminton Scorekeeper",
   "short_name": "Rally",
-  "description": "A phone-friendly badminton doubles scoreboard",
+  "description": "A phone-friendly badminton scoreboard with Blob-backed match history and local tournaments",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#0b1718",
