@@ -34,3 +34,7 @@
 .big-team[role=button]{cursor:pointer;user-select:none;transition:transform .12s ease,border-color .12s ease}.big-team[role=button]:hover,.big-team[role=button]:focus-visible{border-color:#d8ff4f;outline:2px solid #d8ff4f;outline-offset:2px}.big-team[role=button]:active{transform:scale(.985)}.big-tap-hint{display:block;margin-top:14px;color:#8aa09a;font-size:clamp(9px,1.2vw,14px)}
 
 .fixture-match-editor{margin:10px 0;padding-top:7px;border-top:1px solid #29413b}.fixture-match-editor summary{font-size:11px;color:#d8ff4f;cursor:pointer}.fixture-match-editor .fixture-controls{margin-top:8px}.fixture-match-editor select{min-width:0;flex:1}
+
+.player-name.current-server{display:inline-block;padding:3px 9px;border-radius:999px;background:#d8ff4f;color:#102018;font-weight:850;box-shadow:0 0 0 2px #d8ff4f44}.player-name.current-server::after{content:" · SERVING";font-size:.65em;letter-spacing:.08em}
+
+.player-name.previous-server{display:inline-block;padding:3px 9px;border:1px dashed #ffb65f;border-radius:999px;color:#ffd29d;background:#392819;font-weight:750}.player-name.previous-server::after{content:" · LAST SERVED";font-size:.62em;letter-spacing:.06em}
